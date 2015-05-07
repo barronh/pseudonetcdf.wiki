@@ -6,24 +6,30 @@ Quick intro to:
 2. viewing file as CDL (like ncdump)
 3. Creating tileplot/map figures
 
-## Generate a CF compliant NetCDF file (readable in Panoply/IDV)
+## Generate a CF compliant NetCDF file
 
-pncgen -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
+Example creates a file that is readable by Panoply or IDV
+
+    pncgen -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
 
 ## View CDL
 
-pncdump -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
+    pncdump -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
 
 ## Make Map/Tileplot
 
-pncview -f bpch -r time,mean -s layer47,0 /path/to/ctm.bpch /path/for/output/ctm.nc
+    pncview -f bpch -r time,mean -s layer47,0 /path/to/ctm.bpch /path/for/output/ctm.nc
 
 ## Make profile
 
-pncview -f bpch -r time,mean -r latitude,mean -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm.nc
+Example averages time and space to make a vertical profile. The user then select the variable and chooses to make a profile. The mean could be replaced by max, std, var, median, etc.
+
+    pncview -f bpch -r time,mean -r latitude,mean -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm.nc
 
 ## Extract Data from Coordinates (example groundlayer, Ox)
 
-pncdump -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch /path/for/output/ctm.nc
+Example extracts groundlayer Ox at two locations and displays it on the screen or makes an output file
 
-pncgen -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch /path/for/output/ctm.nc
+    pncdump -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch
+
+    pncgen -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch /path/for/output/ctm.nc
