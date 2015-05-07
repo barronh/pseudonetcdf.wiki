@@ -6,7 +6,6 @@ PseudoNetCDF provides this same data interface for the following data formats fr
 
 Try our:
   * [Install Instructions](Install Instructions)
-  * [Basic Tutorials](BasicTutorials)
   * [CAMx Tutorials](CAMxTutorials)
   * [GEOS-Chem Tutorials](GC-Tutorials)
   * [Recipes](Recipes)
