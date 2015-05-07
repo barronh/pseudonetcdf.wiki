@@ -5,7 +5,7 @@ The project is inspired by [NetCDF](http://www.unidata.ucar.edu/software/netcdf/
 PseudoNetCDF provides this same data interface for the following data formats from [CAMx](www.camx.org), RACM2 box-model outputs, Kinetic Pre-Processor outputs, CMAQ box-model outputs, ICARTT formatted data, [GEOS-Chem](http://www.geos-chem.org), and more.
 
 Try our:
-  * [Install Instructions](InstallInstructions)
+  * [Install Instructions](Install Instructions)
   * [Basic Tutorials](BasicTutorials)
   * [CAMx Tutorials](CAMxTutorials)
   * [GEOS-Chem Tutorials](GC-Tutorials)
