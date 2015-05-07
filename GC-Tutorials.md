@@ -26,7 +26,7 @@ Example averages time and space to make a vertical profile. The user then select
 
     pncview -f bpch -r time,mean -r latitude,mean -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm.nc
 
-## Extract Data from Coordinates (example groundlayer, Ox)
+## Extract Data from Coordinates
 
 Example extracts groundlayer Ox at two locations and displays it on the screen or makes an output file
 
