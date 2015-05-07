@@ -8,19 +8,25 @@ Quick intro to:
 
 ## Generate a CF compliant NetCDF file
 
-Example creates a file that is readable by Panoply or IDV
+Example creates a file that is readable by Panoply or IDV for plotting.
 
     pncgen -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
 
 ## View CDL
 
-    pncdump -f bpch /path/to/ctm.bpch /path/for/output/ctm.nc
+Viewing CDL is often useful to know what you have (dimensions, variable, etc)
 
-## Make Map/Tileplot
+    pncdump -f bpch --header /path/to/ctm.bpch /path/for/output/ctm.nc
+
+You can also view all the data as ascii. To avoid overload you might look just at the zonal averages at the surface.
+
+    pncdump -f bpch -r time,mean -s layer47,0 -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm.nc
+
+## Plot Map/Tileplot
 
     pncview -f bpch -r time,mean -s layer47,0 /path/to/ctm.bpch /path/for/output/ctm.nc
 
-## Make profile
+## Plot Vertical Profile
 
 Example averages time and space to make a vertical profile. The user then select the variable and chooses to make a profile. The mean could be replaced by max, std, var, median, etc.
 
