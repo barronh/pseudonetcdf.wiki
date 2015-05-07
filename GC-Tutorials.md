@@ -9,6 +9,11 @@ Quick intro to:
 5. Extract monitor locations.
 6. Perturb emissions in an existing file.
 
+Assuming:
+1. /path/to/ctm.bpch is the path to a bpch file.
+2. /path/for/output/ctm.nc is the path you want to output to.
+3. tracerinfo.dat and diaginfo.dat are either in your working directory or colocated with the bpch input file.
+
 ## Generate a CF compliant NetCDF file
 
 Example creates a file that is readable by Panoply or IDV for plotting.
