@@ -4,7 +4,10 @@ Quick intro to:
 
 1. converting to CF compliant NetCDF
 2. viewing file as CDL (like ncdump)
-3. Creating tileplot/map figures
+3. Plot tileplot/map figures
+4. Plot vertical profiles.
+5. Extract monitor locations.
+6. Perturb emissions in an existing file.
 
 ## Generate a CF compliant NetCDF file
 
@@ -39,3 +42,12 @@ Example extracts groundlayer Ox at two locations and displays it on the screen o
     pncdump -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch
 
     pncgen -f bpch --extract=-74,24/-90,30 -s layer47,0 -v Ox /path/to/ctm.bpch /path/for/output/ctm.nc
+
+## Perturb Emissions
+
+This example increases emissions from just one file by 50%
+
+    $pncload -f bpch,noscale=True /path/to/emis.bpch
+    >>> NOx_0[:] *= 1.50
+    >>> ifile0.sync()
+    >>> exit()
