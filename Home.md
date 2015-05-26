@@ -6,13 +6,13 @@ PseudoNetCDF provides this same data interface for the following data formats fr
 
 Try our:
   * [Install Instructions](Install Instructions)
-  * [CAMx Tutorials](CAMxTutorials)
+  * [CAMx Tutorials](CAMx Tutorials)
   * [GEOS-Chem Tutorials](GC-Tutorials)
   * [Recipes](Recipes)
 
 
 Quick tour:
- * [Install](InstallInstructions): `pip install git+git://github.com/barronh/pseudonetcdf.git`
+ * [Install](Install Instructions): `pip install git+git://github.com/barronh/pseudonetcdf.git`
  * Download example icartt file: e.g., [HOx from INTEX-NA](ftp://ftp-air.larc.nasa.gov/pub/INTEXA/DC8_AIRCRAFT/BRUNE.WILLIAM/HOX_DC8_20040626_R0.ict)
  * Dump an icartt file in CDL: `pncdump -f ffi1001 HOX_DC8_20040626_R0.ict`
  * Create a netcdf from an icartt file: `pncgen -f ffi1001 HOX_DC8_20040626_R0.ict HOX_DC8_20040626_R0.nc`

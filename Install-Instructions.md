@@ -38,3 +38,16 @@ Install Instructions
     8. `pip install --no-deps --upgrade --install-option="--prefix=${PWD}/miniconda/" https://github.com/barronh/pseudonetcdf/archive/master.zip`
   6. You're ready to go!
   
+Requirements
+------------
+**All requirements are met by using [Enthought Python Distribution](http://www.enthought.com/products/edudownload.php)**
+Alternatively, you can install the following:
+  1. [Python >=2.5](http://python.org)
+  1. [NumPy >=1.2](http://numpy.scipy.org)
+  1. [YAML](http://www.yaml.org)
+  1. Optionally, one of the below netcdf readers
+    * [pynetcdf](http://pypi.python.org/pypi/pynetcdf/0.7)
+    * [pupynere](http://pypi.python.org/pypi/pupynere/)
+    * [netCDF4](http://code.google.com/p/netcdf4-python)
+    * [netCDF3](http://code.google.com/p/netcdf4-python)
+    * [Scientific](http://dirac.cnrs-orleans.fr/plone/software/scientificpython/)
