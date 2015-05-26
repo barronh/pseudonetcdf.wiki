@@ -33,16 +33,16 @@ from PseudoNetCDF.camxfiles.Memmaps import *
 from numpy import *
 
 # set file paths
-windpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_wind.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
-zppath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_zp.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
-kvpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_kv.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.TKE.v45'
-lupath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_landuse.hgbpa_04km.utcsr'
-temppath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_temp.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
-crpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_cr.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
-humpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0/grid_04k/camx_hum.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
-ptpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0_reg8_pscfv2/grid_04k/camx_cb05_ei_el.20050519.hgb8h2.bc05may.reg7a_pscfv2'
-gepath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/inputs/CAMx/tceq2005ep0_reg8_pscfv2/grid_04k/camx_cb05_ei_lo.20050519.hgb8h2.bc05may.reg8.hgbpa_04km'
-aconcpath = '/Volumes/ServerRAID/simulations/2005_05_hg_TCEQ/predicted/CAMx/tceq2005ep0_reg8_pscfv2/grid_04k/camx451_cb05.20050519.hgb8h2.bc05may.reg8_pscfv2.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.avrg.hgbpa_04km'
+windpath = 'camx_wind.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
+zppath = 'camx_zp.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
+kvpath = 'camx_kv.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.TKE.v45'
+lupath = 'camx_landuse.hgbpa_04km.utcsr'
+temppath = 'camx_temp.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
+crpath = 'camx_cr.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
+humpath = 'camx_hum.20050519.hgbpa_04km.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.v45'
+ptpath = 'camx_cb05_ei_el.20050519.hgb8h2.bc05may.reg7a_pscfv2'
+gepath = 'camx_cb05_ei_lo.20050519.hgb8h2.bc05may.reg8.hgbpa_04km'
+aconcpath = 'camx451_cb05.20050519.hgb8h2.bc05may.reg8_pscfv2.2005ep0_eta_dbemis_fddats_uhsst_utcsrlulc.avrg.hgbpa_04km'
 
 # Open files
 windfile = wind(windpath, rows = 65, cols = 83)
