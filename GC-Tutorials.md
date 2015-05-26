@@ -24,11 +24,11 @@ Example creates a file that is readable by Panoply or IDV for plotting.
 
 Viewing CDL is often useful to know what you have (dimensions, variable, etc)
 
-    pncdump -f bpch --header /path/to/ctm.bpch /path/for/output/ctm.nc
+    pncdump -f bpch --header /path/to/ctm.bpch
 
 You can also view all the data as ascii. To avoid overload you might look just at the zonal averages at the surface.
 
-    pncdump -f bpch -r time,mean -s layer47,0 -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm.nc
+    pncdump -f bpch -r time,mean -s layer47,0 -r longitude,mean /path/to/ctm.bpch
 
 ## Plot Map/Tileplot
 
