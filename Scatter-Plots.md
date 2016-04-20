@@ -15,8 +15,6 @@ This tutorial makes a scatter plot with ozone and optionally adds a trend line. 
     # import NetCDF Processing loading functions
     from PseudoNetCDF.pncparse import pncparse
 
-    # import coordinate processing functions
-    from PseudoNetCDF.coordutil import gettimes
 
     # Read in all inputs with the following options
     # returns all files and an archive of arguments (including defaults)
