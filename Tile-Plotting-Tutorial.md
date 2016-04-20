@@ -1,6 +1,6 @@
 # How to make a typical tileplot
 
-Below is a method to make tile plots using PseudoNetCDF with CMAQ. 
+Below are two methods for making tile plots. The first is in the python environment and the second is from the command line interface.  These tutorials show work with CMAQ, but can easily be modified for CAMx or GEOS-Chem (see [modifications](Tutorial Modifications))
 
 # Method 1 - Python with PseudoNetCDF
 
