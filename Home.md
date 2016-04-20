@@ -6,9 +6,10 @@ PseudoNetCDF provides this same data interface for the following data formats fr
 
 Try our:
   * [Install Instructions](Install Instructions)
-  * [CAMx Tutorials](CAMx Tutorials)
-  * [GEOS-Chem Tutorials](GC-Tutorials)
-  * [Typical Needs](Tutorials for Typical Needs)
+  * [Typical Needs](Tutorials for Typical Needs) (CMAQ examples with optional [modifications for CAMx or GEOS-Chem](Tutorial Modifications))
+  * Some model specific tutorials
+    * [CAMx Tutorials](CAMx Tutorials)
+    * [GEOS-Chem Tutorials](GC-Tutorials)
 
 
 Quick tour:
