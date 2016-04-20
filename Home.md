@@ -8,7 +8,7 @@ Try our:
   * [Install Instructions](Install Instructions)
   * [CAMx Tutorials](CAMx Tutorials)
   * [GEOS-Chem Tutorials](GC-Tutorials)
-  * [Recipes](Recipes)
+  * [Typical Needs](Tutorials for Typical Needs)
 
 
 Quick tour:
