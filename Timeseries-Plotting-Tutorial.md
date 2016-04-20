@@ -1,6 +1,6 @@
 # How to make a time plot?
 
-This tutorial explains how to make a time series plot.
+Below are two methods for making time series plots. The first is in the python environment and the second is from the command line interface.  These tutorials show work with CMAQ, but can easily be modified for CAMx or GEOS-Chem (see [modifications](Tutorial Modifications))
 
 
 # Method 1 - Using PseudoNetCDF functions in a python environment
