@@ -49,6 +49,7 @@ This option uses PseudoNetCDF functions to make tile plotting easy. You can then
     # with the same color scale as the model
     # you must define obsx, obsy, and obsvalues
     # map.scatter(obsx, obsy, c = obsvalues, marker = 'o', size = 40, norm = patches.norm)
+    plt.colorbar()
     plt.savefig('O3_lay1_tavg_pypnc.png')
 
 # Method 2 - Python with pncmap.py
