@@ -56,4 +56,4 @@ This option uses PseudoNetCDF functions to make tile plotting easy. You can then
 
 This method basically does the same thing as above, but from the command line with several additional options. To add observations, simply add a 1-D files after the 2-D tile plot data. See `pncmap.py --help` for more options
 
-    !pncmap.py -v O3 -s LAY,0 -r TSTEP,mean --norm="Normalize()" /path/to/inputfile O3_lay1_tavg_pnc
+    !pncmap.py -v O3 --from-conv=ioapi -s LAY,0 -r TSTEP,mean --norm="Normalize()" /path/to/inputfile O3_lay1_tavg_pnc
