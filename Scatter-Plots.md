@@ -44,5 +44,5 @@ This tutorial makes a scatter plot with ozone and optionally adds a trend line. 
 
 # Method 2 - Script
 
-   pncscatter.py -v O3 /path/to/inputfilex /path/to/inputfiley rootoutput
+    pncscatter.py -v O3 /path/to/inputfilex /path/to/inputfiley rootoutput
 
