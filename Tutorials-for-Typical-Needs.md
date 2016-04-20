@@ -4,4 +4,4 @@ There are several typical needs in the field.
 * [timeseries plots](Timeseries Plotting Tutorial)
 * [scatter plots](Scatter Plot Tutorial)
 * [quantile-quantile plots](Scatter Plot Tutorial)
-* [Statistical Evaluation](Model Performance Evaluation - Statistical)
+* [Statistical Evaluation](Statistical Evaluation)
