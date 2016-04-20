@@ -1,5 +1,5 @@
 # How to make a scatter plot?
-This tutorial makes a scatter plot with ozone and optionally adds a trend line.  Method 1 uses pseudonetcdf inside python and method 2 uses a script from the command line or DOS prompt.
+Below are two methods for making scatter plots with optional regression lines. The first is in the python environment and the second is from the command line interface.  These tutorials show work with CMAQ, but can easily be modified for CAMx or GEOS-Chem (see [modifications](Tutorial Modifications))
 
 # Method 1 - PseudoNetCDF in Python
 
@@ -46,4 +46,3 @@ This tutorial makes a scatter plot with ozone and optionally adds a trend line. 
 # Method 2 - Script from CLI
 
     pncscatter.py -v O3 /path/to/inputfilex /path/to/inputfiley rootoutput
-
