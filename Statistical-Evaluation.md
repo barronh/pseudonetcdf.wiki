@@ -1,10 +1,14 @@
 # How do I evaluate my model?
 
-# Preparation - Extract model results at observational sites.
+PseudoNetCDF provides a method for evaluating models using predefined functions or your own functions. First, get a sense for what functions are predefined. Then look at the first method using the Python Environment and the second using the command line interface (CLI).
 
-pncgen --extract="lon1,lat1/lon2,lat2/.../lonN,latN" inpath modatobspath
+# What functions are available?
 
-# Method 1
+    pydoc PseudoNetCDF.pnceval
+
+
+
+# Method 1 - Python Environment
 
     # input must exist on your machine
     inpathmod = '/path/to/inputfile'
@@ -34,6 +38,8 @@ pncgen --extract="lon1,lat1/lon2,lat2/.../lonN,latN" inpath modatobspath
         print vark, 'Fractional Error', FE(obsv, modv)
     
 
-# What functions are available?
+# Method 2 - CLI
 
-    pydoc PseudoNetCDF.pnceval
+    pncgen --extract="lon1,lat1/lon2,lat2/.../lonN,latN" inpath modatobspath
+    pnceval --funcs=FB,FE --variables=O3 obspath modatobspath 
+
