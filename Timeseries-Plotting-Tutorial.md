@@ -5,6 +5,8 @@ This tutorial explains how to make a time series plot.
 
 # Method 1 - Using PseudoNetCDF functions in a python environment
 
+    # input must exist on your machine
+    inpath = '/path/to/inputfile'
     # import plotting library to save figures
     from matplotlib import pyplot as plt
 
