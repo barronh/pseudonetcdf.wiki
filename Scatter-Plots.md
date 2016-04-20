@@ -39,9 +39,10 @@ This tutorial makes a scatter plot with ozone and optionally adds a trend line. 
 
     vmin = np.minimum(varx.min(), vary.min())
     vmax = np.maximum(varx.max(), vary.max())
-    plt.legend()
     plt.xlim(vmin, vmax)
     plt.ylim(vmin, vmax)
+
+    plt.legend()
     plt.savefig('scatter.png')
 
 # Method 2 - Script from CLI
