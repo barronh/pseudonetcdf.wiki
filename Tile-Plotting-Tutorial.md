@@ -2,10 +2,6 @@
 
 Below is a method to make tile plots using PseudoNetCDF with CMAQ. 
 
-## Tutorials can be modified to work with CAMx or GEOS-Chem
-
-To use make the same plots with CAMx input, add the "-f uamiv" option to method two or "-f", "uamiv" to the args in the pncparse statement in method 1. To make the same plots with geos-chem, add the "-f bpch" option to method two or "-f", "bpch" to the args in pncparse. For geos-chem, you must also either change the variable name (e.g. "IJ-AVG-$_O3") or use "bpch,nogroup=True" instead of "bpch".
-
 # Method 1 - Python with PseudoNetCDF
 
 This option uses PseudoNetCDF functions to make tile plotting easy. You can then add anything else you want using standard matplotlib and basemap functions.
