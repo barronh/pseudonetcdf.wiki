@@ -24,10 +24,14 @@ To use make the same plots with CAMx input, add the "-f uamiv" option to method 
     infile = infiles[0]
 
     map = getmap(infile)
+    map.drawcoastlines()
+    map.drawstates()
+    map.drawcounties()
     xbnds, xunit = getxbnds(infile)
     ybnds, yunit = getybnds(infile)
     X, Y = np.meshgrid(xbnds, ybnds)
-    map.pcolor(X, Y, infile.variables['O3'][0, 0,:])
+    O3 = infile.variables['O3'][0, 0] # remove the singlet dimensions for time and layer
+    map.pcolor(X, Y, O3)
     # you can add observations simply too!
     # map.scatter(obsx, obsy, c = obsvalues, marker = 'o', size = 40)
     plt.savefig('O3_lay1_tavg_pypnc.png')
