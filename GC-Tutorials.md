@@ -38,7 +38,7 @@ You can also view all the data as ascii. To avoid overload you might look just a
 
 Example averages time and space to make a vertical profile. The user then select the variable and chooses to make a profile. The mean could be replaced by max, std, var, median, etc.
 
-    pncvertprofilc.py -f bpch -r time,mean -r latitude,mean -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm
+    pncvertprofile.py -f bpch -r time,mean -r latitude,mean -r longitude,mean /path/to/ctm.bpch /path/for/output/ctm
 
 ## Extract Data from Coordinates
 
