@@ -24,6 +24,10 @@ This option uses PseudoNetCDF functions to make tile plotting easy. You can then
 
     # Read in all inputs with the following options
     # returns all files and an archive of arguments (including defaults)
+    # implicit option '-f', 'netcdf' opens the file as netcdf (other -f options "bpch", "uamiv")
+    # option '--from-conv', 'ioapi' uses the ioapi meta-data to derive latitudes, longitudes, and time variables
+    # option '--slice', 'LAY,0' takes the first layer
+    # option '--reduce', 'TSTEP,mean' takes the average over time (use any function in the numpy library)
     infiles, args = pncparse(args = [inpath, '--from-conv', 'ioapi', '--variables', 'O3', '--slice', 'LAY,0', '--reduce', 'TSTEP,mean'])
     infile = infiles[0]
     
