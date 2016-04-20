@@ -1,6 +1,8 @@
 # How to make a scatter plot?
 This tutorial makes a scatter plot with ozone and optionally adds a trend line.  Method 1 uses pseudonetcdf inside python and method 2 uses a script from the command line or DOS prompt.
 
+# Method 1 - PseudoNetCDF in Python
+
     # input must exist on your machine
     inpath = '/path/to/inputfile'
 
@@ -42,7 +44,7 @@ This tutorial makes a scatter plot with ozone and optionally adds a trend line. 
     plt.ylim(vmin, vmax)
     plt.savefig('scatter.png')
 
-# Method 2 - Script
+# Method 2 - Script from CLI
 
     pncscatter.py -v O3 /path/to/inputfilex /path/to/inputfiley rootoutput
 
