@@ -2,6 +2,8 @@
 
 PseudoNetCDF provides a method for evaluating models using predefined functions or your own functions. First, get a sense for what functions are predefined. Then look at the first method using the Python Environment and the second using the command line interface (CLI).
 
+These tutorials show work with CMAQ, but can easily be modified for CAMx or GEOS-Chem (see [modifications](Tutorial Modifications))
+
 # What functions are available?
 
     pydoc PseudoNetCDF.pnceval
@@ -42,4 +44,3 @@ PseudoNetCDF provides a method for evaluating models using predefined functions 
 
     pncgen --extract="lon1,lat1/lon2,lat2/.../lonN,latN" inpath modatobspath
     pnceval --funcs=FB,FE --variables=O3 obspath modatobspath 
-
