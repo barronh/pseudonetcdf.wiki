@@ -33,7 +33,7 @@ You can also view all the data as ascii. To avoid overload you might look just a
 
 ## Plot Map/Tileplot
 
-    pncmap.py -v -f bpch -r time,mean -s layer47,0 /path/to/ctm.bpch /path/for/output/ctm
+    pncmap.py -f bpch -r time,mean -s layer47,0 /path/to/ctm.bpch /path/for/output/ctm
 
 ## Plot Vertical Profile
 
