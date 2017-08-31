@@ -42,3 +42,4 @@ For GEOS-Chem ND49, an example is shown below.
 }
 ```
 
+The ellipsis (`...`) represent many other species that can be mapped. A default mappings.json file can be created using the template option from pncglobal2cmaq.py.
