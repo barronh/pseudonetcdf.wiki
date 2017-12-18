@@ -1,3 +1,7 @@
+# Boundary Conditions from GEOS-Chem ND49 files
+
+[Full Process described on GEOS-Chem wiki](http://wiki.seas.harvard.edu/geos-chem/index.php/Linking_GEOS-Chem_to_CMAQ#pncglobal2cmaq)
+
 # Boundary Conditions from GEOS-Chem Benchmark
 
 Making boundary conditions from GEOS-Chem Benchmark simulations is easy and accessible, though not ideal.
