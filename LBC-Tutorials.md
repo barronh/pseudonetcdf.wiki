@@ -2,6 +2,12 @@
 
 [Full Process described on GEOS-Chem wiki](http://wiki.seas.harvard.edu/geos-chem/index.php/Linking_GEOS-Chem_to_CMAQ#pncglobal2cmaq)
 
+Steps:
+1. Run GEOS-Chem with ND49 enabled with all chemical tracers, pressure, and temperature
+2. Prepare CMAQ MCIP inputs
+3. [Download Mapping files from GEOS-Chem to CMAQ mechanisms](Global-To-CMAQ)
+4. Run pncglobal2cmaq.py
+
 # Boundary Conditions from GEOS-Chem Benchmark
 
 Making boundary conditions from GEOS-Chem Benchmark simulations is easy and accessible, though not ideal.
@@ -9,7 +15,7 @@ Making boundary conditions from GEOS-Chem Benchmark simulations is easy and acce
 In [Issue #7](https://github.com/barronh/pseudonetcdf/issues/7), I was asked to create functionality to produce lateral boundary conditions from GEOS-Chem Benchmarks. These benchmarks are run for a single year (w/ 1-year spinup) and so are only year-specific for the benchmark year, and only output monthly averages. Ideally, boundary conditions would come from day-specific ND49 results. That being said, representative month-specific inputs would be better than a constant and easy to obtain.
 
 Steps:
-1. Download mappings.json and update
+1. [Download Mapping files from GEOS-Chem to CMAQ mechanisms](Global-To-CMAQ)
 2. Download GEOS-Chem Benchmark
 3. Run pncglobal2cmaq.py
 
