@@ -13,13 +13,19 @@ Lateral Boundary Conditions from any global model can be connected to a regional
     "PRESS": <defn>,
     "AIRMOLDEN": <defn>,
     "AIRMASSDEN": <defn>,
-    CMAQSPECIES: {
+    "CMAQSPECIES": {
         "<CMAQSPCNAME1>": <defn>,
         ...
         "<CMAQSPCNAMEN>": <defn>,
     }
 }
 ```
+
+where:
+  - `<>` indicate user defined values
+  - `<defn>` is a dictionary of with at least the following keys "expression" and "outunit". These can optionally include `"manual_unit": true` and comments
+  - `<CMAQSPCNAME>` should be a CMAQ species
+
 ## Comments
 ## Vertical State
 
