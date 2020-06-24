@@ -9,7 +9,7 @@ Try our:
 
 
 Quick tour:
-  * Install: pip install git+https://code.google.com/p/pseudonetcdf/
+  * Install: pip install pseudonetcdf
   * Download example icartt file: e.g., [HOx fromm INTEX-NA](ftp://ftp-air.larc.nasa.gov/pub/INTEXA/DC8_AIRCRAFT/BRUNE.WILLIAM/HOX_DC8_20040626_R0.ict)
   * Dump an icartt file in CDL: python -m PseudoNetCDF.pncdump -f ffi1001 HOX\_DC8\_20040626\_R0.ict
   * Create a netcdf from an icartt file: python -m PseudoNetCDF.pncgen -f ffi1001 HOX\_DC8\_20040626\_R0.ict HOX\_DC8\_20040626\_R0.nc
