@@ -1,10 +1,11 @@
 In the sciences, file formats abound and it is easy to spend more effort reading/writing data than analyzing it. The goal of PseudoNetCDF is to provide a single abstract interface for many data formats. The project is inspired by [NetCDF](http://www.unidata.ucar.edu/software/netcdf/) PseudoNetCDF abstracts many file formats using the data/object model from NetCDF.  The NetCDF library has a strong object model, a long history, and a long list of meta-data conventions.  Rather than designing our own interface, we rely on the power and simplicity of the Scientific.IO.NetCDF python interface for the NetCDF library.  PseudoNetCDF provides this same data interface for the following data formats from CAMx (www.camx.org), RACM2 box-model outputs, Kinetic Pre-Processor outputs, CMAQ box-model outputs, ICARTT formatted data, and more.
 
 Try our:
-  * [Install Instructions](Install Instructions)
-  * [Basic Tutorials](Basic Tutorials)
-  * [CAMx Tutorials](CAMx Tutorials)
-  * [Recipes](Recipes)
+  * [[Install Instructions|Install Instructions]]
+  * [[Basic Tutorials|Basic Tutorials]]
+  * [[CAMx Tutorials|CAMx Tutorials]]
+  * [[Recipes|Recipes]]
+
 
 
 Quick tour:
