@@ -16,12 +16,17 @@ Alternatively, you can install the following:
 Library Install Instructions
 ----------------------------
 
-1. Windows
-  1. Install Anaconda3 using Windows executable
-  2. Open DOS command prompt (start run -> type "cmd" -> hit enter
-  3. type "pip install https://github.com/barronh/pseudonetcdf/archive/master.zip"
-2. Mac OSX or Linux with (or without) Permissions
-  1. Install the Anaconda3 Python Distribution (install in the prefix ~/anaconda3)
-  2. Install following "Get Pip" instructions at http://www.pip-installer.org/en/latest/installing.html
-  3. Open a Terminal
-  4. type "sudo pip install https://github.com/barronh/pseudonetcdf/archive/master.zip"
+Windows
+~~~~~~~
+
+1. Install Anaconda3 using Windows executable
+2. Open DOS command prompt (start run -> type "cmd" -> hit enter
+3. type "pip install https://github.com/barronh/pseudonetcdf/archive/master.zip"
+
+Mac OSX or Linux with (or without) Permissions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. Install the Anaconda3 Python Distribution (install in the prefix ~/anaconda3)
+2. Install pip following "Get Pip" instructions at http://www.pip-installer.org/en/latest/installing.html
+3. Open a Terminal
+4. type "sudo pip install https://github.com/barronh/pseudonetcdf/archive/master.zip"
